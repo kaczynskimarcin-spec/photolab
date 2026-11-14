@@ -1,0 +1,9 @@
+{
+  "name": "fotolab-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proste portfolio fotograficzne w Node.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
