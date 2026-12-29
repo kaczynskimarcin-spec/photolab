@@ -1,22 +1,17 @@
-# Fotolab - portfolio fotograficzne
+# Fotolab
 
-Prosta, responsywna strona portfolio uruchamiana przez Node.js - bez dodatkowych bibliotek i instalowania pakietów.
+Responsywna galeria fotograficzna z filtrowaniem według kategorii i podglądem zdjęć w powiększeniu. Interfejs korzysta z HTML, CSS i JavaScriptu. Pliki udostępnia serwer oparty na wbudowanym module HTTP w Node.js.
 
 ## Uruchomienie
 
-Zainstaluj Node.js, otwórz terminal w folderze projektu i wpisz:
+Zainstaluj Node.js i uruchom serwer z katalogu projektu.
 
-```powershell
+```sh
 node server.js
 ```
 
-Otwórz potem [http://localhost:3000](http://localhost:3000). Zatrzymaj serwer skrótem `Ctrl+C`.
+Otwórz [localhost:3000](http://127.0.0.1:3000). Aby zatrzymać serwer, naciśnij `Ctrl+C`.
 
-## Pierwsze zmiany
+## Zdjęcia
 
-- W `public/index.html` zmień nazwę, opis, podpisy zdjęć i adres e-mail.
-- Adresy przykładowych zdjęć znajdziesz w `public/index.html`. Podmień je na własne zdjęcia, najlepiej zapisane w folderze `public/images/`.
-- Wygląd strony edytuj w `public/styles.css`.
-- Kategorie i zachowanie galerii edytuj w `public/script.js`.
-
-Zdjęcia demonstracyjne są ładowane z Unsplash, więc do ich wyświetlenia potrzebny jest internet. Własne pliki z `public/images/` będą działać lokalnie.
+Galeria korzysta z przykładowych zdjęć z Unsplash. Ich wczytanie wymaga dostępu do internetu. Adresy i podpisy zdjęć są w [public/index.html](public/index.html), a filtrowanie i podgląd obsługuje [public/script.js](public/script.js).
