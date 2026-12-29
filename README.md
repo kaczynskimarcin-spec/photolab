@@ -1,6 +1,6 @@
-# Fotolab — portfolio fotograficzne
+# Fotolab - portfolio fotograficzne
 
-Prosta, responsywna strona portfolio uruchamiana przez Node.js — bez dodatkowych bibliotek i instalowania pakietów.
+Prosta, responsywna strona portfolio uruchamiana przez Node.js - bez dodatkowych bibliotek i instalowania pakietów.
 
 ## Uruchomienie
 
